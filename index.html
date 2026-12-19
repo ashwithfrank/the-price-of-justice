@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Price of Justice</title>
+<meta name="description" content="A novel by Ashwith Frank. A story of love, loss and the long search for truth.">
+<meta property="og:image" content="assets/cover.webp">
+<meta name="theme-color" content="#12111F">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('pj:theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;document.documentElement.style.setProperty('--fs',[17,19,21,23,26][+(localStorage.getItem('pj:fs')||1)]+'px')}catch(e){}</script>
+<style>
+:root{--bg:#F1F2F4;--ink:#1E1B2E;--mute:#66647A;--line:#D9DAE1;--gold:#9A6A14;--panel:#FAFAFB;--fs:19px;--serif:'Newsreader',Georgia,'Times New Roman',serif}
+:root[data-theme=dark]{--bg:#12111F;--ink:#E6E3EE;--mute:#9591AB;--line:#2A2842;--gold:#F2B632;--panel:#1A1930}
+*{box-sizing:border-box}html{scroll-padding-top:4rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);line-height:1.7;transition:background .25s,color .25s}
+button,a{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#bar{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0);background:var(--bg);border-bottom:1px solid var(--line);transition:transform .25s}
+#bar.hide{transform:translateY(-100%)}
+#bar .row{display:flex;align-items:center;justify-content:space-between;height:3.2rem;padding:0 .6rem;max-width:44rem;margin:auto}
+#bar .t{font-style:italic;font-size:1rem;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 .5rem}
+.ib{min-width:2.75rem;height:2.75rem;border-radius:.5rem;font-size:1.05rem}.ib:hover{background:var(--line)}
+#prog{height:2px;background:var(--gold);width:0}
+#set{position:absolute;right:.6rem;top:calc(3.2rem + env(safe-area-inset-top,0));background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:.9rem;display:none;gap:.9rem;flex-direction:column;min-width:13rem}
+#set.open{display:flex}.srow{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.95rem}
+.seg{display:flex;border:1px solid var(--line);border-radius:.5rem;overflow:hidden}.seg button{padding:.35rem .8rem}.seg button[aria-pressed=true]{background:var(--gold);color:var(--bg)}
+#drawer{position:fixed;inset:0 auto 0 0;width:min(21rem,86vw);z-index:30;background:var(--panel);border-right:1px solid var(--line);transform:translateX(-100%);transition:transform .28s;padding:calc(1.2rem + env(safe-area-inset-top,0)) 0 2rem;overflow:auto}
+#drawer.open{transform:none}#scrim{position:fixed;inset:0;z-index:25;background:rgba(10,9,20,.5);opacity:0;pointer-events:none;transition:opacity .28s}#scrim.open{opacity:1;pointer-events:auto}
+#drawer h2{font-size:1.1rem;font-style:italic;font-weight:500;margin:0 1.4rem 1rem}
+.cl a{display:block;padding:.7rem 1.4rem;text-decoration:none;border-left:3px solid transparent}.cl a:hover{background:var(--line)}
+.cl a[aria-current=true]{border-left-color:var(--gold);color:var(--gold)}.cl small{display:block;color:var(--mute);font-size:.8rem}
+main{max-width:34rem;margin:0 auto;padding:calc(5.5rem + env(safe-area-inset-top,0)) 1.35rem calc(5rem + env(safe-area-inset-bottom,0))}
+.home{text-align:center}.home img{width:min(15rem,62vw);border-radius:.4rem;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.home h1{font-size:2.5rem;line-height:1.1;font-weight:500;font-style:italic;margin:1.8rem 0 .5rem}
+.home p{color:var(--mute);margin:.2rem 0}.btn{display:inline-block;margin:1.8rem 0 2.2rem;padding:.8rem 2rem;border:1px solid var(--gold);border-radius:99px;color:var(--gold);text-decoration:none}
+.btn:hover{background:var(--gold);color:var(--bg)}.home .cl{text-align:left;border-top:1px solid var(--line)}
+.ch-head{margin:1rem 0 3rem;text-align:center}.ch-head .p{color:var(--gold);font-size:.9rem;font-style:italic}
+.ch-head .n{color:var(--mute);font-size:.95rem;margin-top:.4rem}.ch-head h1{font-size:2rem;line-height:1.2;font-weight:500;margin:.3rem 0}.ch-head .m{color:var(--mute);font-size:.85rem}
+article{font-size:var(--fs);hyphens:auto;-webkit-hyphens:auto}article p{margin:0 0 1.15em;text-align:left}
+article hr{border:0;text-align:center;margin:2.4em 0;height:1em}article hr::before{content:'◆';font-size:.6rem;color:var(--gold);letter-spacing:1em;padding-left:1em}
+.pn{display:flex;justify-content:space-between;gap:1rem;margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;max-width:48%;color:var(--gold)}.pn small{display:block;color:var(--mute)}.pn a:last-child{text-align:right;margin-left:auto}
+.end{text-align:center;color:var(--mute);margin-top:2rem}.end a{color:var(--gold)}
+.err{text-align:center;color:var(--mute);padding-top:3rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header id="bar">
+ <div class="row">
+  <button class="ib" id="menu" aria-label="Open chapter list">☰</button>
+  <a class="t" id="ttl" href="#/" style="text-decoration:none">The Price of Justice</a>
+  <button class="ib" id="aa" aria-label="Reading settings" aria-expanded="false">Aa</button>
+ </div>
+ <div id="prog"></div>
+ <div id="set">
+  <div class="srow">Text size <div class="seg"><button id="fm" aria-label="Smaller text">A−</button><button id="fp" aria-label="Larger text">A+</button></div></div>
+  <div class="srow">Theme <div class="seg"><button id="tl" aria-pressed="false">Light</button><button id="td" aria-pressed="false">Dark</button></div></div>
+ </div>
+</header>
+<div id="scrim"></div>
+<nav id="drawer" aria-label="Chapters"><h2>Chapters</h2><div class="cl" id="dl"></div></nav>
+<main id="view"></main>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),L=localStorage,sv=(k,v)=>{try{L.setItem(k,v)}catch(e){}},gv=(k,d)=>{try{return L.getItem(k)??d}catch(e){return d}};
+const SZ=[17,19,21,23,26];let cfg={},chs=[],cur=null;
+const smart=t=>t.replace(/(^|[\s(\[\u2014-])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/(^|[\s(\[\u2014-])'/g,'$1\u2018').replace(/'/g,'\u2019');
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const mins=w=>Math.max(1,Math.round(w/230))+' min read';
+function theme(t){document.documentElement.dataset.theme=t;sv('pj:theme',t);$('#tl').setAttribute('aria-pressed',t==='light');$('#td').setAttribute('aria-pressed',t==='dark');$('meta[name=theme-color]').content=t==='dark'?'#12111F':'#F1F2F4'}
+function fs(d){let i=Math.min(4,Math.max(0,+gv('pj:fs',1)+d));sv('pj:fs',i);document.documentElement.style.setProperty('--fs',SZ[i]+'px')}
+function drawer(o){$('#drawer').classList.toggle('open',o);$('#scrim').classList.toggle('open',o);$('#set').classList.remove('open')}
+const list=()=>chs.map(c=>`<a href="#/ch/${c.n}" ${cur===c.n?'aria-current="true"':''}>${esc(c.title)}<small>Chapter ${c.n} · ${mins(c.words)}</small></a>`).join('');
+function paintList(){$('#dl').innerHTML=list()+(cfg.authorNote?`<a href="#/note">A note from the author</a>`:'')}
+function home(){cur=null;paintList();const s=JSON.parse(gv('pj:pos','null'));const r=s&&chs.find(c=>c.n===s.n);
+ $('#view').innerHTML=`<section class="home"><img src="assets/cover.webp" alt="Book cover: a father and daughter on a bench at sunset" width="450" height="675"><h1>${esc(cfg.title)}</h1><p>${esc(cfg.tagline||'')}</p><p>${esc(cfg.author||'')}</p><a class="btn" href="#/ch/${r?r.n:(chs[0]||{n:1}).n}">${r?'Continue reading':'Start reading'}</a><div class="cl">${list()}${cfg.authorNote?'<a href="#/note">A note from the author</a>':''}</div></section>`;scrollTo(0,0);prog()}
+async function md(url){const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw 0;return r.text()}
+async function chapter(n){const i=chs.findIndex(c=>c.n===n);if(i<0)return missing();const c=chs[i];cur=n;paintList();
+ try{let t=await md('chapters/'+encodeURIComponent(c.file));t=t.replace(/^\s*#{1,6}\s+.+\n/,'');
+  const p=chs[i-1],x=chs[i+1],part=cfg.parts&&cfg.parts[n];
+  $('#view').innerHTML=`<div class="ch-head">${part?`<div class="p">${esc(part)}</div>`:''}<div class="n">Chapter ${n}</div><h1>${esc(c.title)}</h1><div class="m">${mins(c.words)}</div></div><article>${marked.parse(smart(t),{breaks:false})}</article>
+  <div class="pn">${p?`<a href="#/ch/${p.n}"><small>Previous</small>${esc(p.title)}</a>`:'<span></span>'}${x?`<a href="#/ch/${x.n}"><small>Next</small>${esc(x.title)}</a>`:''}</div>
+  ${x?'':`<p class="end">That’s everything published so far.${cfg.authorNote?` <a href="#/note">A note from the author</a>`:''}</p>`}`;
+  document.title=c.title+' · '+cfg.title;const s=JSON.parse(gv('pj:pos','null'));
+  scrollTo(0,s&&s.n===n?s.y*(document.documentElement.scrollHeight-innerHeight):0);prog()}catch(e){missing()}}
+async function note(){cur=null;paintList();try{const t=await md(cfg.authorNote);$('#view').innerHTML=`<article>${marked.parse(smart(t))}</article><div class="pn"><a href="#/">Back to start</a></div>`;scrollTo(0,0);prog()}catch(e){missing()}}
+function missing(){$('#view').innerHTML='<p class="err">This chapter isn’t available yet.<br><a href="#/" style="color:var(--gold)">Back to the start</a></p>'}
+function route(){drawer(false);const h=location.hash.replace(/^#/,'');let m;document.title=cfg.title||'The Price of Justice';
+ if(m=h.match(/^\/ch\/(\d+)/))chapter(+m[1]);else if(h==='/note')note();else home()}
+let lastY=0;
+function prog(){const d=document.documentElement,max=d.scrollHeight-innerHeight,p=max>0?scrollY/max:0;$('#prog').style.width=(cur?p*100:0)+'%'}
+let tm;addEventListener('scroll',()=>{prog();const y=scrollY;$('#bar').classList.toggle('hide',y>lastY&&y>120);lastY=y;
+ if(cur){clearTimeout(tm);tm=setTimeout(()=>{const d=document.documentElement;sv('pj:pos',JSON.stringify({n:cur,y:+(scrollY/Math.max(1,d.scrollHeight-innerHeight)).toFixed(4)}))},250)}},{passive:true});
+$('#menu').onclick=()=>drawer(true);$('#scrim').onclick=()=>drawer(false);
+$('#aa').onclick=()=>{const o=$('#set').classList.toggle('open');$('#aa').setAttribute('aria-expanded',o)};
+$('#fm').onclick=()=>fs(-1);$('#fp').onclick=()=>fs(1);$('#tl').onclick=()=>theme('light');$('#td').onclick=()=>theme('dark');
+addEventListener('keydown',e=>{if(e.key==='Escape'){drawer(false)}else if(cur&&!/INPUT|TEXTAREA/.test(e.target.tagName)){const i=chs.findIndex(c=>c.n===cur);if(e.key==='ArrowRight'&&chs[i+1])location.hash='#/ch/'+chs[i+1].n;if(e.key==='ArrowLeft'&&chs[i-1])location.hash='#/ch/'+chs[i-1].n}});
+addEventListener('hashchange',route);
+theme(document.documentElement.dataset.theme);
+Promise.all([fetch('site.json').then(r=>r.json()).catch(()=>({})),fetch('chapters/chapters.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[])]).then(([c,m])=>{cfg=Object.assign({title:'The Price of Justice'},c);chs=m;$('#ttl').textContent=cfg.title;route()});
+})();
+</script>
+</body>
+</html>
